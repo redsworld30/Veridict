@@ -70,16 +70,25 @@ body {
 }
 
 .wordmark {
-  font-weight: 700;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
-  color: var(--green-3);
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
-  text-shadow: 0 0 32px var(--glow);
+  line-height: 0;
+  filter: drop-shadow(0 0 20px var(--glow));
+  transition: opacity 0.2s ease, filter 0.2s ease;
 }
 
 .wordmark:hover {
-  color: #fff;
+  opacity: 0.95;
+  filter: drop-shadow(0 0 24px var(--glow)) brightness(1.08);
+}
+
+.wordmark__img {
+  display: block;
+  height: clamp(3.35rem, 10.5vw, 5.25rem);
+  width: auto;
+  max-width: min(26rem, 92vw);
+  object-fit: contain;
 }
 
 .hero {
@@ -194,34 +203,6 @@ body {
   background: rgba(12, 74, 110, 0.55);
   border-color: rgba(96, 165, 250, 0.45);
   transform: translateY(-1px);
-}
-
-.value-block {
-  padding: 1.75rem 1.5rem;
-  border-radius: 0.75rem;
-  background: linear-gradient(135deg, rgba(12, 74, 110, 0.2) 0%, rgba(6, 78, 59, 0.15) 100%);
-  border: 1px solid var(--border);
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2) inset, 0 20px 50px rgba(0, 0, 0, 0.25);
-}
-
-.value-heading {
-  font-size: 1.05rem;
-  font-weight: 600;
-  margin: 0 0 0.75rem;
-  color: #f1f5f9;
-  line-height: 1.45;
-}
-
-.value-body {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 1rem;
-  line-height: 1.55;
-}
-
-.value-body strong {
-  color: var(--green-3);
-  font-weight: 600;
 }
 
 .anchor-target {
